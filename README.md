@@ -8,7 +8,7 @@
 
 <p align="left"> 
   <img alt="Top Langs" style="height:150px; vertical-align:middle;"
- src="https://github-readme-stats.latte72r.vercel.app/api/top-langs/?username=latte72r&layout=compact&show_icons=true&theme=merko&hide=Typst" />
+ src="https://github-readme-stats.latte72r.vercel.app/api/top-langs/?username=latte72r&layout=compact&show_icons=true&theme=merko&hide=Typst,CSS,Shell" />
   <img alt="github stats" style="height:150px; vertical-align:middle;"
  src="https://github-readme-stats.latte72r.vercel.app/api?username=latte72r&theme=merko&show_icons=true" />
 </p>
